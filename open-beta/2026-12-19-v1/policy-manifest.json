@@ -1,0 +1,22 @@
+{
+  "version": "2026-12-19-open-beta-v1",
+  "published_date": "2026-12-19",
+  "scope": "External TestFlight beta; applies upon acceptance and authorized availability",
+  "documents": [
+    {
+      "type": "terms",
+      "url": "https://rickyfernandez2003.github.io/fenderbender-legal/open-beta/2026-12-19-v1/terms/",
+      "sha256": "4738300f0227f9064439126d01be5c7996a9f2b03ff2f581b262214271afa67e"
+    },
+    {
+      "type": "privacy",
+      "url": "https://rickyfernandez2003.github.io/fenderbender-legal/open-beta/2026-12-19-v1/privacy/",
+      "sha256": "31e9df9484bab7b3c4b6dd69cc9a6e6592cec85072e7f7bd8a9a8bc5d4ae4ddc"
+    },
+    {
+      "type": "community",
+      "url": "https://rickyfernandez2003.github.io/fenderbender-legal/open-beta/2026-12-19-v1/community/",
+      "sha256": "6634f5df5008c3903e8f2f97f94131f9e25fde35b148e4986f722aa0f3bdef41"
+    }
+  ]
+}
